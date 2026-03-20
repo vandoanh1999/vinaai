@@ -23,7 +23,7 @@ export const Greeting = () => {
         initial={{ opacity: 0, y: 10 }}
         transition={{ delay: 0.5 }}
       >
-        Xin ch&agrave;o! &#x1F44B;
+        Xin chào! 👋
       </motion.div>
       <motion.div
         animate={{ opacity: 1, y: 0 }}
@@ -32,7 +32,7 @@ export const Greeting = () => {
         initial={{ opacity: 0, y: 10 }}
         transition={{ delay: 0.6 }}
       >
-        T&ocirc;i c&oacute; th&#x1EC3; gi&uacute;p g&igrave; cho b&#x1EA1;n h&ocirc;m nay?
+        Tôi có thể giúp gì cho bạn hôm nay?
       </motion.div>
       <motion.div
         animate={{ opacity: 1 }}
@@ -40,7 +40,7 @@ export const Greeting = () => {
         initial={{ opacity: 0 }}
         transition={{ delay: 0.8 }}
       >
-        {["Vi&#x1EBF;t code", "Ph&acirc;n t&iacute;ch d&#x1EEF; li&#x1EC7;u", "S&aacute;ng t&#x1EA1;o n&#x1ED9;i dung", "Gi&#x1EA3;i to&aacute;n"].map((tag) => (
+        {["Viết code", "Phân tích dữ liệu", "Sáng tạo nội dung", "Giải toán"].map((tag) => (
           <span
             key={tag}
             className="rounded-full border border-zinc-700 bg-zinc-800/50 px-3 py-1 text-sm text-zinc-300 transition-colors hover:border-cyan-500/50 hover:text-cyan-400"
