@@ -250,11 +250,11 @@ export async function POST(request: Request) {
 
     if (
       error instanceof Error &&
-      error.message?.includes(
-        "AI Gateway requires a valid credit card on file to service requests"
-      )
+      (error.message?.includes("API key") ||
+        error.message?.includes("authentication") ||
+        error.message?.includes("GOOGLE_GENERATIVE_AI_API_KEY"))
     ) {
-      return new ChatSDKError("bad_request:activate_gateway").toResponse();
+      return new ChatSDKError("bad_request:ai_provider").toResponse();
     }
 
     console.error("Unhandled error in chat API:", error, { vercelId });
