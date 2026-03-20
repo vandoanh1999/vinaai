@@ -71,8 +71,8 @@ export function AppSidebar({ user }: { user: User | undefined }) {
                   setOpenMobile(false);
                 }}
               >
-                <span className="cursor-pointer rounded-md px-2 font-semibold text-lg hover:bg-muted">
-                  Chatbot
+                <span className="cursor-pointer rounded-md bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text px-2 font-bold text-lg text-transparent hover:opacity-80">
+                  VinaAI
                 </span>
               </Link>
               <div className="flex flex-row gap-1">
